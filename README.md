@@ -53,15 +53,21 @@ The goal is to understand the fundamental principles behind search engines by ex
 
 ### Web Search Engine
 
-[![Web Search Engine Screenshot](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg?raw=true)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)
+<a href="[https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)">
+  <img src="Screenshots/web-search.jpg" alt="Web Search Engine Screenshot" width="700">
+</a>
 
 ### Image Search Engine
 
-[![Image Search Engine Screenshot](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg?raw=true)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)
+<a href="[https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)">
+  <img src="Screenshots/image-search.jpg" alt="Image Search Engine Screenshot" width="700">
+</a>
 
 ### Reverse Image Search Engine
 
-[![Reverse Image Search Screenshot](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg?raw=true)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)
+<a href="[https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)">
+  <img src="Screenshots/reverse-image-search.jpg" alt="Reverse Image Search Screenshot" width="700">
+</a>
 
 ## ⚙️ Installation and Setup
 
