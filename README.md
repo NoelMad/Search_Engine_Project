@@ -1,5 +1,3 @@
-Here is the cleaned-up `README.md` ready to copy directly into your file:
-
 ```markdown
 # Python Search Engine Suite 🔎
 
@@ -55,18 +53,15 @@ The goal is to understand the fundamental principles behind search engines by ex
 
 ### Web Search Engine
 
-[![Web Search Engine Screenshot](Screenshots/web-search.jpg)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)
+[![Web Search Engine Screenshot](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)
 
 ### Image Search Engine
 
-[![Image Search Engine Screenshot](Screenshots/image-search.jpg)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)
+[![Image Search Engine Screenshot](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)
 
 ### Reverse Image Search Engine
 
-[![Reverse Image Search Screenshot](Screenshots/reverse-image-search.jpg)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)
-```[cite: 2]
-
-
+[![Reverse Image Search Screenshot](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
