@@ -52,22 +52,15 @@ The goal is to understand the fundamental principles behind search engines by ex
 ## 📸 Screenshots
 
 ### Web Search Engine
-
-![Web Search Engine Screenshot](Screenshots/web-search.jpg)
-
-[View Web Search Engine Screenshot on GitHub](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)
+<img width="2940" height="1912" alt="web-search" src="https://github.com/user-attachments/assets/2a58a842-efe4-4ac3-a7b7-6b8e980f1aaf" />
 
 ### Image Search Engine
+<img width="2940" height="1912" alt="image-search" src="https://github.com/user-attachments/assets/fb92519a-9952-4959-9215-a41ff26d34a6" />
 
-![Image Search Engine Screenshot](Screenshots/image-search.jpg)
-
-[View Image Search Engine Screenshot on GitHub](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)
 
 ### Reverse Image Search Engine
+<img width="2940" height="1912" alt="reverse-image-search" src="https://github.com/user-attachments/assets/14dc2ce8-0669-4b64-942d-49bb259edcbc" />
 
-![Reverse Image Search Screenshot](Screenshots/reverse-image-search.jpg)
-
-[View Reverse Image Search Screenshot on GitHub](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)
 
 ## ⚙️ Installation and Setup
 
