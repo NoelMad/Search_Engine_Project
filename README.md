@@ -55,15 +55,15 @@ The goal is to understand the fundamental principles behind search engines by ex
 
 ### Web Search Engine
 
-![Web Search Engine Screenshot](screenshots/web-search.jpg)
+![Web Search Engine Screenshot](Screenshots/web-search.jpg)
 
 ### Image Search Engine
 
-![Image Search Engine Screenshot](screenshots/image-search.jpg)
+![Image Search Engine Screenshot](Screenshots/image-search.jpg)
 
 ### Reverse Image Search Engine
 
-![Reverse Image Search Screenshot](screenshots/reverse-image-search.jpg)
+![Reverse Image Search Screenshot](Screenshots/reverse-image-search.jpg)
 
 ## ⚙️ Installation and Setup
 
