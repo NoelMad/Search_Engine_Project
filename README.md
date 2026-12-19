@@ -51,35 +51,17 @@ The goal is to understand the fundamental principles behind search engines by ex
 
 ## 📸 Screenshots
 
-Screenshots of the applications will be added here to demonstrate their interfaces and functionality.
-
 ### Web Search Engine
 
-<!-- Add your web search screenshot below -->
-![Web Search Engine Screenshot](screenshots/web-search.png)
+![Web Search Engine Screenshot](screenshots/web-search.jpg)
 
 ### Image Search Engine
 
-<!-- Add your image search screenshot below -->
-![Image Search Engine Screenshot](screenshots/image-search.png)
+![Image Search Engine Screenshot](screenshots/image-search.jpg)
 
 ### Reverse Image Search Engine
 
-<!-- Add your reverse image search screenshot below -->
-![Reverse Image Search Screenshot](screenshots/reverse-image-search.png)
-
-> **To add screenshots:** Create a `screenshots/` folder in your repository, save your images there using the filenames above, and commit them to GitHub.
-
-## 🎥 Project Demo
-
-Watch the video demonstration to see the applications in action.
-
-**Demo Video:** [Add your demo video link here]
-
-<!-- Alternatively, embed a GIF preview stored in your repository -->
-<!-- ![Search Engine Demo](screenshots/search-engine-demo.gif) -->
-
-The demonstration will showcase the search interfaces, example queries, displayed results, and reverse image search workflow.
+![Reverse Image Search Screenshot](screenshots/reverse-image-search.jpg)
 
 ## ⚙️ Installation and Setup
 
