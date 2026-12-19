@@ -49,19 +49,6 @@ The goal is to understand the fundamental principles behind search engines by ex
 
 **Additional technologies:** Update this list to include the actual libraries, databases, machine learning frameworks, and tools used in your implementation.
 
-## 📸 Screenshots
-
-### Web Search Engine
-<img width="2940" height="1912" alt="web-search" src="https://github.com/user-attachments/assets/2a58a842-efe4-4ac3-a7b7-6b8e980f1aaf" />
-
-### Image Search Engine
-<img width="2940" height="1912" alt="image-search" src="https://github.com/user-attachments/assets/fb92519a-9952-4959-9215-a41ff26d34a6" />
-
-
-### Reverse Image Search Engine
-<img width="2940" height="1912" alt="reverse-image-search" src="https://github.com/user-attachments/assets/14dc2ce8-0669-4b64-942d-49bb259edcbc" />
-
-
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
