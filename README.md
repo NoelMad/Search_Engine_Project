@@ -63,6 +63,8 @@ The goal is to understand the fundamental principles behind search engines by ex
 
 [![Reverse Image Search Screenshot](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg?raw=true)](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)
 
+## ⚙️ Installation and Setup
+
 ### Prerequisites
 
 Before running the project, install:
@@ -143,7 +145,7 @@ If the repository contains separate applications or entry points, follow the app
 Open the local URL displayed in your terminal, commonly:
 
 ```text
-[http://127.0.0.1:5000](http://127.0.0.1:5000)
+http://127.0.0.1:5000
 
 ```
 
