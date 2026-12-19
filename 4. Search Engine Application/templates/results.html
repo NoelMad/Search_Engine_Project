@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Results for "{{ query }}"</h2>
+        <a href="/websearch">New Search</a> | 
+        <a href="/imagesearch">Image Search</a> | 
+        <a href="/reverseimagesearch">Reverse Image Search</a>
+        <hr>
+
+        {% if results %}
+            <ul class="results-list">
+                {% for item in results %}
+                    <li>
+                        <h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+                        <p>{{ item.snippet }}</p>
+                    </li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>No matching documents found.</p>
+        {% endif %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>Image Search Results</h2>
+        <a href="/imagesearch">Text Image Search</a> | 
+        <a href="/reverseimagesearch">Reverse Image Search</a>
+        <hr>
+
+        {% if uploaded_img %}
+            <div class="query-preview">
+                <h3>Uploaded Image:</h3>
+                <img src="{{ uploaded_img }}" alt="Query Image" width="200">
+            </div>
+        {% endif %}
+
+        <div class="image-grid">
+            {% if images %}
+                {% for item in images %}
+                    <div class="image-card">
+                        <!-- Updated to use item.url matching images.json -->
+                        <img src="{{ item.url }}" alt="{{ item.alt_text }}" width="250">
+                        <p>{{ item.alt_text }}</p>
+                    </div>
+                {% endfor %}
+            {% else %}
+                <p>No matching images found.</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

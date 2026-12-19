@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Web Search</h1>
+        
+        <!-- Navigation links to switch search types -->
+        <p>
+            <a href="/websearch">Web Search</a> | 
+            <a href="/imagesearch">Image Search</a> | 
+            <a href="/reverseimagesearch">Reverse Image Search</a>
+        </p>
+        <hr>
+
+        <form action="/results" method="POST">
+            <input type="text" name="query" placeholder="Enter keywords..." required>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</body>
+</html>

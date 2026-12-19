@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Engine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Search Engine</h1>
+        <nav class="search-modes">
+            <a href="/websearch">Web Search</a> | 
+            <a href="/imagesearch">Image Search</a> | 
+            <a href="/reverseimagesearch">Reverse Image Search</a>
+        </nav>
+
+        <!-- Default Quick Web Search Bar -->
+        <form action="/results" method="POST">
+            <input type="text" name="query" placeholder="Search the web..." required>
+            <button type="submit">Search</button>
+        </form>
+    </div>
+</body>
+</html>

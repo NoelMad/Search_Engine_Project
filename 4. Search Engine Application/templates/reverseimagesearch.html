@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse Image Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Reverse Image Search</h1>
+        <p>Upload an image to find visually similar matches:</p>
+
+        <!-- enctype="multipart/form-data" is required for file uploads -->
+        <form action="/reverseimagesearchresult" method="POST" enctype="multipart/form-data">
+            <input type="file" name="query_img" accept="image/*" required>
+            <button type="submit">Upload &amp; Search</button>
+        </form>
+
+        {% if query_path %}
+            <hr>
+            <section class="query-preview">
+                <h2>Your Uploaded Image</h2>
+                <img src="{{ query_path }}" width="250" alt="Uploaded query image">
+            </section>
+
+            <section class="search-results">
+                <h2>Matching Images</h2>
+                {% if scores %}
+                    <div class="image-grid">
+                        {% for distance, image_path in scores %}
+                            <div class="image-card">
+                                <img src="{{ image_path }}" width="250" alt="Matching image result">
+                                <p>Distance: {{ "%.4f"|format(distance) }}</p>
+                            </div>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <p>No matching images found.</p>
+                {% endif %}
+            </section>
+        {% endif %}
+
+        <p><a href="/">Back to Home</a></p>
+    </div>
+</body>
+</html>
