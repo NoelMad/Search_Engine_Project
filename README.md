@@ -1,4 +1,6 @@
+Here is the cleaned-up `README.md` ready to copy directly into your file:
 
+```markdown
 # Python Search Engine Suite 🔎
 
 A collection of search engine web applications built with **Python and Flask**, exploring how search engines discover, organize, rank, and retrieve information from the web and images.
@@ -80,6 +82,7 @@ Depending on the reverse image search implementation, additional machine learnin
 
 ```bash
 git clone YOUR_REPOSITORY_URL
+
 ```
 
 Replace `YOUR_REPOSITORY_URL` with your GitHub repository URL.
@@ -88,6 +91,7 @@ Replace `YOUR_REPOSITORY_URL` with your GitHub repository URL.
 
 ```bash
 cd YOUR_PROJECT_FOLDER
+
 ```
 
 Replace `YOUR_PROJECT_FOLDER` with the directory created by cloning the repository.
@@ -99,6 +103,7 @@ On macOS or Linux:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
+
 ```
 
 On Windows:
@@ -106,6 +111,7 @@ On Windows:
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
+
 ```
 
 ### 4. Install Dependencies
@@ -114,6 +120,7 @@ If the repository includes a `requirements.txt` file, run:
 
 ```bash
 pip install -r requirements.txt
+
 ```
 
 If it does not, install the dependencies specified by the project before continuing.
@@ -132,6 +139,7 @@ For a Flask application with an entry point named `app.py`, a typical command is
 
 ```bash
 python app.py
+
 ```
 
 If the repository contains separate applications or entry points, follow the appropriate startup instructions for each one.
@@ -139,7 +147,8 @@ If the repository contains separate applications or entry points, follow the app
 Open the local URL displayed in your terminal, commonly:
 
 ```text
-http://127.0.0.1:5000
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
+
 ```
 
 > **Important:** The commands above are examples. Confirm the correct entry-point filenames, dependencies, ports, and configuration against the actual project before publishing these instructions as verified setup steps.
@@ -148,37 +157,37 @@ http://127.0.0.1:5000
 
 This project provides an opportunity to explore several important computer science concepts:
 
-- **Web Crawling:** Discovering and collecting web content.
-- **Indexing:** Organizing collected information for efficient retrieval.
-- **Information Retrieval:** Finding information relevant to a user's query.
-- **Ranking Algorithms:** Ordering results by relevance, including the principles behind PageRank.
-- **Natural Language Processing (NLP):** Exploring how text can be processed for search.
-- **Image Retrieval:** Searching for images using visual information.
-- **Deep Learning and AI:** Exploring image representations and similarity-based retrieval.
+* **Web Crawling:** Discovering and collecting web content.
+* **Indexing:** Organizing collected information for efficient retrieval.
+* **Information Retrieval:** Finding information relevant to a user's query.
+* **Ranking Algorithms:** Ordering results by relevance, including the principles behind PageRank.
+* **Natural Language Processing (NLP):** Exploring how text can be processed for search.
+* **Image Retrieval:** Searching for images using visual information.
+* **Deep Learning and AI:** Exploring image representations and similarity-based retrieval.
 
 ## 🎯 Learning Objectives
 
 Through this project, I explore how to:
 
-- Build web applications using Python and Flask.
-- Understand the fundamental architecture of search engines.
-- Explore web crawling, indexing, and ranking workflows.
-- Apply information retrieval concepts to search applications.
-- Develop text-based and image-based search interfaces.
-- Investigate AI-assisted techniques for reverse image search.
-- Connect backend search logic with a user-facing web interface.
+* Build web applications using Python and Flask.
+* Understand the fundamental architecture of search engines.
+* Explore web crawling, indexing, and ranking workflows.
+* Apply information retrieval concepts to search applications.
+* Develop text-based and image-based search interfaces.
+* Investigate AI-assisted techniques for reverse image search.
+* Connect backend search logic with a user-facing web interface.
 
 ## 🚀 Future Improvements
 
 Potential improvements include:
 
-- Improve search result relevance and ranking.
-- Expand the indexed collection of searchable content.
-- Improve the user interface and mobile responsiveness.
-- Optimize image similarity and retrieval performance.
-- Add error handling and input validation.
-- Add automated tests and improve documentation.
-- Deploy the applications so they can be accessed online.
+* Improve search result relevance and ranking.
+* Expand the indexed collection of searchable content.
+* Improve the user interface and mobile responsiveness.
+* Optimize image similarity and retrieval performance.
+* Add error handling and input validation.
+* Add automated tests and improve documentation.
+* Deploy the applications so they can be accessed online.
 
 ## 📚 Learning Resources
 
@@ -192,10 +201,15 @@ The project explores concepts related to web search, image search, reverse image
 
 **Noel Madera Jr.**
 
-Computer Science Student 
+Computer Science Student
 
 GitHub: [@NoelMad](https://github.com/NoelMad)
 
 ---
 
 *Built to explore the technology and computer science principles behind search engines.*
+
+## 📄 Disclaimer & Educational Use
+
+Sample images—including recognizable TV character images used for testing search and image-retrieval functionality—belong to their respective copyright owners and are included solely for educational and personal demonstration purposes. This project is not affiliated with or endorsed by the copyright holders, and is not intended for commercial use.
+
