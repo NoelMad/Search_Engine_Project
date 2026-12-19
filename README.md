@@ -53,21 +53,21 @@ The goal is to understand the fundamental principles behind search engines by ex
 
 ### Web Search Engine
 
-<a href="[https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)">
-  <img src="Screenshots/web-search.jpg" alt="Web Search Engine Screenshot" width="700">
-</a>
+![Web Search Engine Screenshot](Screenshots/web-search.jpg)
+
+[View Web Search Engine Screenshot on GitHub](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/web-search.jpg)
 
 ### Image Search Engine
 
-<a href="[https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)">
-  <img src="Screenshots/image-search.jpg" alt="Image Search Engine Screenshot" width="700">
-</a>
+![Image Search Engine Screenshot](Screenshots/image-search.jpg)
+
+[View Image Search Engine Screenshot on GitHub](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/image-search.jpg)
 
 ### Reverse Image Search Engine
 
-<a href="[https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)">
-  <img src="Screenshots/reverse-image-search.jpg" alt="Reverse Image Search Screenshot" width="700">
-</a>
+![Reverse Image Search Screenshot](Screenshots/reverse-image-search.jpg)
+
+[View Reverse Image Search Screenshot on GitHub](https://github.com/NoelMad/Search_Engine_Project/blob/main/Screenshots/reverse-image-search.jpg)
 
 ## ⚙️ Installation and Setup
 
@@ -151,7 +151,7 @@ If the repository contains separate applications or entry points, follow the app
 Open the local URL displayed in your terminal, commonly:
 
 ```text
-http://127.0.0.1:5000
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 ```
 
